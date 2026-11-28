@@ -138,7 +138,7 @@ cd pb
 باید فایل مخصوص **Linux x64** (یا `linux_amd64`) را از گیت‌هاب رسمی PocketBase دانلود کنیم. دستور زیر آخرین نسخه پایدار را دانلود می‌کند:
 
 ```bash
-wget https://github.com/pocketbase/pocketbase/releases/download/v0.42.3/pocketbase_0.42.3_linux_amd64.zip
+wget https://ganigeorgiev.com/meta/pocketbase/pocketbase/download/v0.42.3/pocketbase_0.42.3_linux_amd64.zip
 ```
 چند ثانیه صبر کنید تا دانلود ۱۰۰٪ شود. حالا اگر دستور `ls` بزنید، فایل `pocketbase_0.42.3_linux_amd64.zip` را می‌بینید.
 
